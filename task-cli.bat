@@ -1,2 +1,2 @@
 @echo off
-py thingy.py %*
+py main.py %*
